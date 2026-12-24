@@ -1,0 +1,507 @@
+{
+  "source": "stockfish-lichess-library.csv.gz",
+  "format": "UTF-8 CSV compressed with gzip; each part has its own header",
+  "total_rows": 6217718,
+  "part_count": 83,
+  "max_part_bytes": 24000000,
+  "parts": [
+    {
+      "file": "stockfish-lichess-library-part-001.csv.gz",
+      "rows": 75000,
+      "bytes": 15301271,
+      "sha256": "47bfb0a605fc6274ac645dd958fc586ac154f2006778b20d828eea28f9df5942"
+    },
+    {
+      "file": "stockfish-lichess-library-part-002.csv.gz",
+      "rows": 75000,
+      "bytes": 15349885,
+      "sha256": "9785ee056e83a17d69119f5e51a63c2afe355a14dd29c299a42bfb9b0e3138f9"
+    },
+    {
+      "file": "stockfish-lichess-library-part-003.csv.gz",
+      "rows": 75000,
+      "bytes": 15339168,
+      "sha256": "d7e42de65f5f7fa4f111a16f09b260fc12f84690ce45d2dea682f3941094ae2c"
+    },
+    {
+      "file": "stockfish-lichess-library-part-004.csv.gz",
+      "rows": 75000,
+      "bytes": 15352021,
+      "sha256": "fd876a52536c702ec8a39d1ff7ca6711d05356be249336743ecad68cb4037913"
+    },
+    {
+      "file": "stockfish-lichess-library-part-005.csv.gz",
+      "rows": 75000,
+      "bytes": 15334660,
+      "sha256": "11d94c183996c1f2fe8a660efc26e329ebf2437f693e4c6819ea4b5dda7791cd"
+    },
+    {
+      "file": "stockfish-lichess-library-part-006.csv.gz",
+      "rows": 75000,
+      "bytes": 15333165,
+      "sha256": "49bf401c4b2fa946b63bbb6537ce72e52258787c37622d25b84eb036f2add7c3"
+    },
+    {
+      "file": "stockfish-lichess-library-part-007.csv.gz",
+      "rows": 75000,
+      "bytes": 15322903,
+      "sha256": "8f04f556a951cc3ff28b07f84e7dd90a99fddc3d979805db95a7c6b999aa543b"
+    },
+    {
+      "file": "stockfish-lichess-library-part-008.csv.gz",
+      "rows": 75000,
+      "bytes": 15339499,
+      "sha256": "7d7c067ba0fc4058510a0248a92050b65c4404d5051b160761b8cf19ca99430d"
+    },
+    {
+      "file": "stockfish-lichess-library-part-009.csv.gz",
+      "rows": 75000,
+      "bytes": 15335660,
+      "sha256": "c771233a12df41b6e030adb8a931e7703d2e0980e5efbb95784c9b3f0c6a613d"
+    },
+    {
+      "file": "stockfish-lichess-library-part-010.csv.gz",
+      "rows": 75000,
+      "bytes": 15353851,
+      "sha256": "9b8c99a29d50c58c46c893b62f07a0b8af8ebe276868cfdee6cea19f3d511c21"
+    },
+    {
+      "file": "stockfish-lichess-library-part-011.csv.gz",
+      "rows": 75000,
+      "bytes": 15336259,
+      "sha256": "32d24d53531f5fe95bb06663e700b7566d385b777b83a5ad6fff9a839432d6a0"
+    },
+    {
+      "file": "stockfish-lichess-library-part-012.csv.gz",
+      "rows": 75000,
+      "bytes": 15336561,
+      "sha256": "7001ef36370097ac039cb5db09cf3b18cb94bef372df13d760db77825a8fab7d"
+    },
+    {
+      "file": "stockfish-lichess-library-part-013.csv.gz",
+      "rows": 75000,
+      "bytes": 15353551,
+      "sha256": "4cd9db8afb997cf41106e9629926c279a5d8dfacd3ea70555f8747ba0fd49854"
+    },
+    {
+      "file": "stockfish-lichess-library-part-014.csv.gz",
+      "rows": 75000,
+      "bytes": 15320461,
+      "sha256": "1a3828e02b2fee3716d60bab55077bfb7badcd97aec6f7c7d1a20a971cd4326b"
+    },
+    {
+      "file": "stockfish-lichess-library-part-015.csv.gz",
+      "rows": 75000,
+      "bytes": 15331158,
+      "sha256": "aaf71cd579f7bbe50897a92128771d665413dda2a06674826b2d7a3ab258060c"
+    },
+    {
+      "file": "stockfish-lichess-library-part-016.csv.gz",
+      "rows": 75000,
+      "bytes": 15351225,
+      "sha256": "15426305176aebb1618095406c80db6c9f4e67df92bdc0664be87a9035a074a2"
+    },
+    {
+      "file": "stockfish-lichess-library-part-017.csv.gz",
+      "rows": 75000,
+      "bytes": 15348856,
+      "sha256": "ebf5005e22d1410d0db92925c6621aa10cbccf8783822303d58997b87d869861"
+    },
+    {
+      "file": "stockfish-lichess-library-part-018.csv.gz",
+      "rows": 75000,
+      "bytes": 15326158,
+      "sha256": "84ddc5c989fc8fc1ffd6da9a1e84b9f9bd3f10a2dd1a7090c1c2ded515043141"
+    },
+    {
+      "file": "stockfish-lichess-library-part-019.csv.gz",
+      "rows": 75000,
+      "bytes": 15351171,
+      "sha256": "7eac5e45fe4d0b474bf85a91fce62baf15e2b12f0b44bb964c1d471680007c03"
+    },
+    {
+      "file": "stockfish-lichess-library-part-020.csv.gz",
+      "rows": 75000,
+      "bytes": 15338030,
+      "sha256": "88e3c848016bc60bb720ee7679bdb96b39c91699b0d35496586682496fda916e"
+    },
+    {
+      "file": "stockfish-lichess-library-part-021.csv.gz",
+      "rows": 75000,
+      "bytes": 15341915,
+      "sha256": "5ee6f49b10652e9b7cd0d79a1c7f91ed6f2284b55417a852bc761d3791606f84"
+    },
+    {
+      "file": "stockfish-lichess-library-part-022.csv.gz",
+      "rows": 75000,
+      "bytes": 15334789,
+      "sha256": "d2e322596624b7232537e0e97df157592d7a8005ad31bccc36c33b8c2c267766"
+    },
+    {
+      "file": "stockfish-lichess-library-part-023.csv.gz",
+      "rows": 75000,
+      "bytes": 15354810,
+      "sha256": "d5321bedc194ad5648b4ca157fa925ee7549da888a0529262d943a40a6d7c90a"
+    },
+    {
+      "file": "stockfish-lichess-library-part-024.csv.gz",
+      "rows": 75000,
+      "bytes": 15348177,
+      "sha256": "10820362b84aee9603a5facc291a8cfa1679048ed68a7413e08c974043aa29b6"
+    },
+    {
+      "file": "stockfish-lichess-library-part-025.csv.gz",
+      "rows": 75000,
+      "bytes": 15350035,
+      "sha256": "c56b46843d7d31a6ce896d6351a095d3f3242637302322452a5b3d024981aea3"
+    },
+    {
+      "file": "stockfish-lichess-library-part-026.csv.gz",
+      "rows": 75000,
+      "bytes": 15339295,
+      "sha256": "7c2ba036430663f59d79591dc55cb202c74048e2526f571ae01a14a67554a7cc"
+    },
+    {
+      "file": "stockfish-lichess-library-part-027.csv.gz",
+      "rows": 75000,
+      "bytes": 15354482,
+      "sha256": "56d54ee87a0e422e9d7e7487e671923ba88f9a99a18275ad1e70be08a06e3da4"
+    },
+    {
+      "file": "stockfish-lichess-library-part-028.csv.gz",
+      "rows": 75000,
+      "bytes": 15342370,
+      "sha256": "aded15c489970de8ab9a8b8572ba6b5538c728905b502d173741e911e5a47484"
+    },
+    {
+      "file": "stockfish-lichess-library-part-029.csv.gz",
+      "rows": 75000,
+      "bytes": 15350226,
+      "sha256": "1588f39243f6c191120ae4623d0421ce1948624cd90af9db18f755aff4184a25"
+    },
+    {
+      "file": "stockfish-lichess-library-part-030.csv.gz",
+      "rows": 75000,
+      "bytes": 15330054,
+      "sha256": "d7a840dead1fccd3afd85270b8801e5f6c13d1e2fe845124bd040239802e4e5d"
+    },
+    {
+      "file": "stockfish-lichess-library-part-031.csv.gz",
+      "rows": 75000,
+      "bytes": 15343342,
+      "sha256": "303f8ae841904a872ae673cfd7e54a3f8728c70dd4f1182396cd3af963c04499"
+    },
+    {
+      "file": "stockfish-lichess-library-part-032.csv.gz",
+      "rows": 75000,
+      "bytes": 15347569,
+      "sha256": "cd9b8f8e0657105c3dfe5a2d60fdaa65cfbe6c51eb5cb48ae3cbd734e38fef9f"
+    },
+    {
+      "file": "stockfish-lichess-library-part-033.csv.gz",
+      "rows": 75000,
+      "bytes": 15333406,
+      "sha256": "431115aa9bbf8a4680e013d9e80ccd62ceb16f5ae5e0b6370be08b974569ed30"
+    },
+    {
+      "file": "stockfish-lichess-library-part-034.csv.gz",
+      "rows": 75000,
+      "bytes": 15345862,
+      "sha256": "39c979c09978c600084b0c64d9d52292e047a6704036c18e160ca87894b5ee34"
+    },
+    {
+      "file": "stockfish-lichess-library-part-035.csv.gz",
+      "rows": 75000,
+      "bytes": 15344952,
+      "sha256": "b1d4ff4e321e4f070c6f027469b28cf93c46215a8359dfed0f3564117fc0b2b0"
+    },
+    {
+      "file": "stockfish-lichess-library-part-036.csv.gz",
+      "rows": 75000,
+      "bytes": 15354776,
+      "sha256": "726b1308531db0a6bf0ea97a5485e5f7fea69b9a1cc858ed91b17feddf16e2d6"
+    },
+    {
+      "file": "stockfish-lichess-library-part-037.csv.gz",
+      "rows": 75000,
+      "bytes": 15345693,
+      "sha256": "cd52017c4cb21002276cb0b10af94b7007c70a00ac46e071e5f01b550f15786b"
+    },
+    {
+      "file": "stockfish-lichess-library-part-038.csv.gz",
+      "rows": 75000,
+      "bytes": 15350414,
+      "sha256": "cb86b451fe2d0460b0197cf63f77abd02c7129d0f70f785218d00fc5f66d8c54"
+    },
+    {
+      "file": "stockfish-lichess-library-part-039.csv.gz",
+      "rows": 75000,
+      "bytes": 15338200,
+      "sha256": "4c2c858dba48938ef7cab4a99942424c18882dd74d9784c50acada5377bd1e13"
+    },
+    {
+      "file": "stockfish-lichess-library-part-040.csv.gz",
+      "rows": 75000,
+      "bytes": 15330987,
+      "sha256": "1d4884f5fcd52b7bee9ec1f93eb59bd4260764dd9248241e30479712cc1d85bd"
+    },
+    {
+      "file": "stockfish-lichess-library-part-041.csv.gz",
+      "rows": 75000,
+      "bytes": 15329000,
+      "sha256": "9f911d96dac3afe1f86953078dff0b1636db49d203b6996d35a9a52cdb9c5c06"
+    },
+    {
+      "file": "stockfish-lichess-library-part-042.csv.gz",
+      "rows": 75000,
+      "bytes": 15355916,
+      "sha256": "a8da71517f3ef94b5e3dbb88ed234939ccf165c1063507450943211d976ea729"
+    },
+    {
+      "file": "stockfish-lichess-library-part-043.csv.gz",
+      "rows": 75000,
+      "bytes": 15349493,
+      "sha256": "480f55cee2bb1dc7095e269886a120eabcca3b12fa81a4f4fc2595262025eaa5"
+    },
+    {
+      "file": "stockfish-lichess-library-part-044.csv.gz",
+      "rows": 75000,
+      "bytes": 15338703,
+      "sha256": "8a1552342ff963ef28ec3640fd2cd8fec5679e9e1ba9a0a015b1e7703f200c2e"
+    },
+    {
+      "file": "stockfish-lichess-library-part-045.csv.gz",
+      "rows": 75000,
+      "bytes": 15333011,
+      "sha256": "045270aa6ef2ad8da0c8b596d0fc054b8c76287b57c1969c1db7618643d13b38"
+    },
+    {
+      "file": "stockfish-lichess-library-part-046.csv.gz",
+      "rows": 75000,
+      "bytes": 15353858,
+      "sha256": "e35c4fd15e926e299e9f6f0a1b2a5f0181a886114cc95513daf06677e0089d71"
+    },
+    {
+      "file": "stockfish-lichess-library-part-047.csv.gz",
+      "rows": 75000,
+      "bytes": 15342494,
+      "sha256": "7a26f2f2bc86b07b388c9c7320768d1de0ae55639806377baa34f81afe27ab46"
+    },
+    {
+      "file": "stockfish-lichess-library-part-048.csv.gz",
+      "rows": 75000,
+      "bytes": 15365740,
+      "sha256": "2fb5890ad8f884577391be409167ffe514225298e9b24da3528a2f00a6c0fb14"
+    },
+    {
+      "file": "stockfish-lichess-library-part-049.csv.gz",
+      "rows": 75000,
+      "bytes": 15341307,
+      "sha256": "045f51b9e6e88a52578ff91a7f8f23d3c31c27c987d7ad7ca57599882b3be30c"
+    },
+    {
+      "file": "stockfish-lichess-library-part-050.csv.gz",
+      "rows": 75000,
+      "bytes": 15342078,
+      "sha256": "9bac67ac46f0b267622bf4651a7177cf22549bcde830398b5363139be850e790"
+    },
+    {
+      "file": "stockfish-lichess-library-part-051.csv.gz",
+      "rows": 75000,
+      "bytes": 15324213,
+      "sha256": "dfb872c7bd5d7e91dbc16a4af018e55f27edfe2ef9bac9d52afc1ea8e7dc2833"
+    },
+    {
+      "file": "stockfish-lichess-library-part-052.csv.gz",
+      "rows": 75000,
+      "bytes": 15329640,
+      "sha256": "678301365d2589d826d41b66b35c9f1aaa40339125e68f6a81ce8b722aa00760"
+    },
+    {
+      "file": "stockfish-lichess-library-part-053.csv.gz",
+      "rows": 75000,
+      "bytes": 15328368,
+      "sha256": "a603927fbc95ab5bb07b2bf3cc5b2d7fb46821601a84156dff7c6bf6e2e29672"
+    },
+    {
+      "file": "stockfish-lichess-library-part-054.csv.gz",
+      "rows": 75000,
+      "bytes": 15332703,
+      "sha256": "276fd3703484eacf927e0f067cfdf7a6dc5015eb74adb26b3848217fc424f343"
+    },
+    {
+      "file": "stockfish-lichess-library-part-055.csv.gz",
+      "rows": 75000,
+      "bytes": 15345454,
+      "sha256": "4a06445a52f1905cca4f61064bc4315f0c6679b46e9fa1622df11e4cda48b1fe"
+    },
+    {
+      "file": "stockfish-lichess-library-part-056.csv.gz",
+      "rows": 75000,
+      "bytes": 15341693,
+      "sha256": "bff0d969dffca09747b62e914ffe559f7c3d1eac0de417385a9cd7877f9e3448"
+    },
+    {
+      "file": "stockfish-lichess-library-part-057.csv.gz",
+      "rows": 75000,
+      "bytes": 15335082,
+      "sha256": "8871f2fd2f144c4bf93d9668725e53505007c720b89c30dae89da2f411cef8b7"
+    },
+    {
+      "file": "stockfish-lichess-library-part-058.csv.gz",
+      "rows": 75000,
+      "bytes": 15332243,
+      "sha256": "868a666fc2ff4a9713475f318b1e008c9d11f657f1ce063d681921cfdb77d43a"
+    },
+    {
+      "file": "stockfish-lichess-library-part-059.csv.gz",
+      "rows": 75000,
+      "bytes": 15348019,
+      "sha256": "1535f7e7e1e6d1f3d2f6e72bf64f13deeb8bf2d5f27f6e933ee586df817f38e2"
+    },
+    {
+      "file": "stockfish-lichess-library-part-060.csv.gz",
+      "rows": 75000,
+      "bytes": 15339010,
+      "sha256": "a871e44da9e00b0ebe60f8819b8117a5a812d0c40de83981dcab77f00916de8f"
+    },
+    {
+      "file": "stockfish-lichess-library-part-061.csv.gz",
+      "rows": 75000,
+      "bytes": 15333763,
+      "sha256": "2a742a06378a5217a8264857bb25c93976a2ff471add84161ed9c37b2944389d"
+    },
+    {
+      "file": "stockfish-lichess-library-part-062.csv.gz",
+      "rows": 75000,
+      "bytes": 15338585,
+      "sha256": "34d162981010721cc741569f25c9e50c5cc69b7a4d478c4e5f55f30f4e47d333"
+    },
+    {
+      "file": "stockfish-lichess-library-part-063.csv.gz",
+      "rows": 75000,
+      "bytes": 15327053,
+      "sha256": "53df5c98ef41e9432919b1ff09f24c862d4023af02e6e9636db5e16f307e8e59"
+    },
+    {
+      "file": "stockfish-lichess-library-part-064.csv.gz",
+      "rows": 75000,
+      "bytes": 15333492,
+      "sha256": "67a6fa405d836addf1a5b6c72551b2d6393636dc109883de5639fa69dd0d0c33"
+    },
+    {
+      "file": "stockfish-lichess-library-part-065.csv.gz",
+      "rows": 75000,
+      "bytes": 15342556,
+      "sha256": "2c1d3b08a2396ef882bc0e4f1c570b9e9bab89f54abe645cc2c2f2f747227be2"
+    },
+    {
+      "file": "stockfish-lichess-library-part-066.csv.gz",
+      "rows": 75000,
+      "bytes": 15339375,
+      "sha256": "e6a5cc20cd54a8c4decbf755f75700015b1936b6364f7b2f36d1b35e0724fed1"
+    },
+    {
+      "file": "stockfish-lichess-library-part-067.csv.gz",
+      "rows": 75000,
+      "bytes": 15323198,
+      "sha256": "a44ccd3e79535aab263f4aa96044bc49cc2e5d843f3d04e0a8b51fa5a844fe84"
+    },
+    {
+      "file": "stockfish-lichess-library-part-068.csv.gz",
+      "rows": 75000,
+      "bytes": 15337941,
+      "sha256": "1c5eb4d4570746ba8bb1d4573aaadb8f280ef5eafae54816991996705af357b2"
+    },
+    {
+      "file": "stockfish-lichess-library-part-069.csv.gz",
+      "rows": 75000,
+      "bytes": 15310792,
+      "sha256": "4ddefb138eb89f33961dfad61a8b88e89659d6d349fdf28932287ae87b666c6c"
+    },
+    {
+      "file": "stockfish-lichess-library-part-070.csv.gz",
+      "rows": 75000,
+      "bytes": 15344202,
+      "sha256": "7349883745c4f8bd0a150264bb169c2c56d4386a97de1963596aff9eeb34fdd7"
+    },
+    {
+      "file": "stockfish-lichess-library-part-071.csv.gz",
+      "rows": 75000,
+      "bytes": 15328902,
+      "sha256": "719f1f6ed6dd4971e01c444149ca2642b09d46f0b91b529bfbf06c511f1a6928"
+    },
+    {
+      "file": "stockfish-lichess-library-part-072.csv.gz",
+      "rows": 75000,
+      "bytes": 15336106,
+      "sha256": "5c420ebad7a11e5eeaabcdb61e012d2cb386002f8473420a153dc0362f8ee46c"
+    },
+    {
+      "file": "stockfish-lichess-library-part-073.csv.gz",
+      "rows": 75000,
+      "bytes": 15325032,
+      "sha256": "38a1c6e4dd4bc082ed8032bb0105411ed024d6f8736791a6f4739ef16ef3234d"
+    },
+    {
+      "file": "stockfish-lichess-library-part-074.csv.gz",
+      "rows": 75000,
+      "bytes": 15332301,
+      "sha256": "5c6ea6d9aebf5b36de35cc9b1b48a218541a8a2c74feaf85627c20a1b42f3d39"
+    },
+    {
+      "file": "stockfish-lichess-library-part-075.csv.gz",
+      "rows": 75000,
+      "bytes": 15336382,
+      "sha256": "690bef9040d3e0b2e0be39eaf64138b31b835689b1c76f8d9b375fe583c2f09d"
+    },
+    {
+      "file": "stockfish-lichess-library-part-076.csv.gz",
+      "rows": 75000,
+      "bytes": 15329601,
+      "sha256": "87eaefed138a3cd0801dc571bb7d2d8d24390e2f667654fff726891c2116f6a2"
+    },
+    {
+      "file": "stockfish-lichess-library-part-077.csv.gz",
+      "rows": 75000,
+      "bytes": 15337784,
+      "sha256": "e7b290a6cc62a88f64b495a3215cb30a33232fd76ac522d33cccef7f6190ba3c"
+    },
+    {
+      "file": "stockfish-lichess-library-part-078.csv.gz",
+      "rows": 75000,
+      "bytes": 15309335,
+      "sha256": "f4adfbd54ad031147939f3e8c4c70782a65ab8876b08c584ff33e46f68d171cc"
+    },
+    {
+      "file": "stockfish-lichess-library-part-079.csv.gz",
+      "rows": 75000,
+      "bytes": 15324778,
+      "sha256": "45b2e6531827a94e1be6f8ce4ae21a7d5908b1f40c91117fae5fa1f59a4f3191"
+    },
+    {
+      "file": "stockfish-lichess-library-part-080.csv.gz",
+      "rows": 75000,
+      "bytes": 15329309,
+      "sha256": "506994914ba8e1a28d0d2546cb114275b93055d43973b1fb83eae8783cf9d356"
+    },
+    {
+      "file": "stockfish-lichess-library-part-081.csv.gz",
+      "rows": 75000,
+      "bytes": 15329799,
+      "sha256": "060eb1b0e545f2bb787fee85be5f02ae54b768bdab243d95aac9092b41051cee"
+    },
+    {
+      "file": "stockfish-lichess-library-part-082.csv.gz",
+      "rows": 75000,
+      "bytes": 15321774,
+      "sha256": "ec0d7d9728112889123b69e4f3104424c527312cb82c25aa03dd6ea657edf2d9"
+    },
+    {
+      "file": "stockfish-lichess-library-part-083.csv.gz",
+      "rows": 67718,
+      "bytes": 13838125,
+      "sha256": "33eeb851427fdc3f4b31a008f41bbf8ba2a67991c4acbe1e4eccd7336f833fe3"
+    }
+  ]
+}
