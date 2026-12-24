@@ -1,0 +1,1093 @@
+{
+  "bundle": "novice-rank-draft-v1.json",
+  "sha256": "a073762c3fd1b1eb1947a6f1ea60f51e206b04abe505a552b38e23e313a68935",
+  "scope": "Novice rank only. The inputs are the three supplied exports. Data rows start at 1 after each CSV header. Paths are zero-based JSON pointers into the rank bundle. Engine values are stored evidence from the exports.",
+  "files": [
+    {
+      "file": "stockfish-lichess-library-part-001.csv.gz",
+      "rows": 75000,
+      "sha256": "47bfb0a605fc6274ac645dd958fc586ac154f2006778b20d828eea28f9df5942"
+    },
+    {
+      "file": "stockfish-lichess-library-part-002.csv.gz",
+      "rows": 75000,
+      "sha256": "9785ee056e83a17d69119f5e51a63c2afe355a14dd29c299a42bfb9b0e3138f9"
+    },
+    {
+      "file": "stockfish-lichess-library-part-003.csv.gz",
+      "rows": 75000,
+      "sha256": "d7e42de65f5f7fa4f111a16f09b260fc12f84690ce45d2dea682f3941094ae2c"
+    }
+  ],
+  "puzzles": {
+    "lichess-0olA8": {
+      "rank": "novice",
+      "rank_index": 0,
+      "division": "Division V",
+      "division_index": 4,
+      "unit": "novice-v-read-the-board",
+      "lesson": "novice-v-read-the-board-rook",
+      "database_id": 83643,
+      "source": "lichess",
+      "source_puzzle_id": "0olA8",
+      "code": "lichess-0olA8",
+      "source_game_url": "https://lichess.org/game/lxDxOaNv#49",
+      "file": "stockfish-lichess-library-part-002.csv.gz",
+      "row": 6596,
+      "fen": "3r2k1/2p2pp1/p6p/8/8/2P4P/2P2PP1/3Q2KR b - - 0 25",
+      "side_to_move": "black",
+      "solution": [
+        "d8d1",
+        "g1h2",
+        "d1h1"
+      ],
+      "rating": 477,
+      "rating_deviation": 85,
+      "popularity": 100,
+      "plays": 240,
+      "themes": [
+        "crushing",
+        "endgame",
+        "hangingpiece",
+        "short"
+      ],
+      "opening_tags": [],
+      "active": true,
+      "validated": true,
+      "engine_evaluation": {
+        "depth": 14,
+        "engine": "Stockfish 19",
+        "best_move": "d8d1",
+        "checked_at": "2026-12-20T02:45:46.270104+00:00",
+        "mate_white": null,
+        "tolerance_cp": 35,
+        "solution_move": "d8d1",
+        "score_cp_white": -707,
+        "solution_loss_cp": 0,
+        "principal_variation": [
+          "d8d1",
+          "g1h2",
+          "d1h1",
+          "h2h1",
+          "a6a5",
+          "h1h2",
+          "a5a4",
+          "h3h4",
+          "a4a3",
+          "h2h3",
+          "a3a2",
+          "g2g3"
+        ],
+        "solution_mate_to_move": null,
+        "solution_is_engine_best": true,
+        "solution_score_cp_to_move": 707
+      },
+      "locations": [
+        {
+          "pointer": "/ranks/0/divisions/0/units/0/lessons/1/sections/0/challenge",
+          "after_source_plies": 0
+        },
+        {
+          "pointer": "/ranks/0/divisions/0/units/0/lessons/1/sections/1/challenge",
+          "after_source_plies": 2
+        },
+        {
+          "pointer": "/ranks/0/divisions/0/units/0/lessons/1/illustrations/0",
+          "after_source_plies": 1
+        },
+        {
+          "pointer": "/ranks/0/divisions/0/units/0/lessons/1/examples/0",
+          "after_source_plies": 0
+        },
+        {
+          "pointer": "/ranks/0/divisions/0/units/0/lessons/1/questions/0",
+          "role": "Knowledge check on the lesson position or idea"
+        },
+        {
+          "pointer": "/ranks/0/divisions/0/units/0/lessons/1/questions/1",
+          "role": "Knowledge check on the lesson position or idea"
+        },
+        {
+          "pointer": "/ranks/0/divisions/0/units/0/lessons/1/questions/2",
+          "role": "Knowledge check on the lesson position or idea"
+        }
+      ]
+    },
+    "lichess-0eh3O": {
+      "rank": "novice",
+      "rank_index": 0,
+      "division": "Division V",
+      "division_index": 4,
+      "unit": "novice-v-read-the-board",
+      "lesson": "novice-v-read-the-board-bishop",
+      "database_id": 67475,
+      "source": "lichess",
+      "source_puzzle_id": "0eh3O",
+      "code": "lichess-0eh3O",
+      "source_game_url": "https://lichess.org/game/C24TIa5U/black#144",
+      "file": "stockfish-lichess-library-part-001.csv.gz",
+      "row": 65428,
+      "fen": "8/8/8/5K2/k7/2B5/1P6/4r3 w - - 32 73",
+      "side_to_move": "white",
+      "solution": [
+        "c3e1",
+        "a4b3",
+        "e1c3"
+      ],
+      "rating": 896,
+      "rating_deviation": 77,
+      "popularity": 90,
+      "plays": 329,
+      "themes": [
+        "crushing",
+        "defensivemove",
+        "endgame",
+        "hangingpiece",
+        "short"
+      ],
+      "opening_tags": [],
+      "active": true,
+      "validated": true,
+      "engine_evaluation": {
+        "depth": 14,
+        "engine": "Stockfish 19",
+        "best_move": "c3e1",
+        "checked_at": "2026-12-20T06:38:06.425205+00:00",
+        "mate_white": null,
+        "tolerance_cp": 35,
+        "solution_move": "c3e1",
+        "score_cp_white": 571,
+        "solution_loss_cp": 0,
+        "principal_variation": [
+          "c3e1",
+          "a4b3",
+          "e1c3",
+          "b3c4",
+          "c3g7",
+          "c4d3",
+          "g7h8",
+          "d3c4",
+          "f5e4",
+          "c4b3"
+        ],
+        "solution_mate_to_move": null,
+        "solution_is_engine_best": true,
+        "solution_score_cp_to_move": 571
+      },
+      "locations": [
+        {
+          "pointer": "/ranks/0/divisions/0/units/0/lessons/2/sections/0/challenge",
+          "after_source_plies": 0
+        },
+        {
+          "pointer": "/ranks/0/divisions/0/units/0/lessons/2/illustrations/0",
+          "after_source_plies": 3
+        },
+        {
+          "pointer": "/ranks/0/divisions/0/units/0/lessons/2/examples/0",
+          "after_source_plies": 0
+        },
+        {
+          "pointer": "/ranks/0/divisions/0/units/0/lessons/2/questions/0",
+          "role": "Knowledge check on the lesson position or idea"
+        },
+        {
+          "pointer": "/ranks/0/divisions/0/units/0/lessons/2/questions/1",
+          "role": "Knowledge check on the lesson position or idea"
+        },
+        {
+          "pointer": "/ranks/0/divisions/0/units/0/lessons/2/questions/2",
+          "role": "Knowledge check on the lesson position or idea"
+        },
+        {
+          "pointer": "/ranks/0/divisions/0/units/0/lessons/2/questions/3",
+          "role": "Knowledge check on the lesson position or idea"
+        }
+      ]
+    },
+    "lichess-08vD8": {
+      "rank": "novice",
+      "rank_index": 0,
+      "division": "Division IV",
+      "division_index": 3,
+      "unit": "novice-iv-safe-captures",
+      "lesson": "novice-iv-loose-piece",
+      "database_id": 16432,
+      "source": "lichess",
+      "source_puzzle_id": "08vD8",
+      "code": "lichess-08vD8",
+      "source_game_url": "https://lichess.org/game/PyJOtt4R#75",
+      "file": "stockfish-lichess-library-part-001.csv.gz",
+      "row": 14385,
+      "fen": "8/8/3b2k1/3P1p2/3N4/1p1n2PP/5P2/2B3K1 b - - 7 38",
+      "side_to_move": "black",
+      "solution": [
+        "d3c1",
+        "d4b3",
+        "c1b3"
+      ],
+      "rating": 830,
+      "rating_deviation": 85,
+      "popularity": 96,
+      "plays": 1344,
+      "themes": [
+        "crushing",
+        "endgame",
+        "hangingpiece",
+        "master",
+        "short"
+      ],
+      "opening_tags": [],
+      "active": true,
+      "validated": true,
+      "engine_evaluation": {
+        "depth": 14,
+        "engine": "Stockfish 19",
+        "best_move": "d3c1",
+        "checked_at": "2026-12-20T05:12:28.664002+00:00",
+        "mate_white": null,
+        "tolerance_cp": 35,
+        "solution_move": "d3c1",
+        "score_cp_white": -490,
+        "solution_loss_cp": 0,
+        "principal_variation": [
+          "d3c1",
+          "d4b3",
+          "c1b3",
+          "f2f4",
+          "b3c5",
+          "g3g4",
+          "d6f4",
+          "g1f2",
+          "f4e5",
+          "g4f5",
+          "g6f5",
+          "f2e2"
+        ],
+        "solution_mate_to_move": null,
+        "solution_is_engine_best": true,
+        "solution_score_cp_to_move": 490
+      },
+      "locations": [
+        {
+          "pointer": "/ranks/0/divisions/1/units/2/lessons/1/sections/0/challenge",
+          "after_source_plies": 0
+        },
+        {
+          "pointer": "/ranks/0/divisions/1/units/2/lessons/1/sections/1/challenge",
+          "after_source_plies": 2
+        },
+        {
+          "pointer": "/ranks/0/divisions/1/units/2/lessons/1/examples/0",
+          "after_source_plies": 0
+        },
+        {
+          "pointer": "/ranks/0/divisions/1/units/2/lessons/1/questions/0",
+          "role": "Knowledge check on the lesson position or idea"
+        },
+        {
+          "pointer": "/ranks/0/divisions/1/units/2/lessons/1/questions/1",
+          "role": "Knowledge check on the lesson position or idea"
+        },
+        {
+          "pointer": "/ranks/0/divisions/1/units/2/lessons/1/questions/2",
+          "role": "Knowledge check on the lesson position or idea"
+        }
+      ]
+    },
+    "lichess-22oBc": {
+      "rank": "novice",
+      "rank_index": 0,
+      "division": "Division III",
+      "division_index": 2,
+      "unit": "novice-iii-check-and-replies",
+      "lesson": "novice-iii-capture-check",
+      "database_id": 207250,
+      "source": "lichess",
+      "source_puzzle_id": "22oBc",
+      "code": "lichess-22oBc",
+      "source_game_url": "https://lichess.org/game/7Hg6BLFP#119",
+      "file": "stockfish-lichess-library-part-003.csv.gz",
+      "row": 55203,
+      "fen": "8/8/8/4P2p/1Q6/kp6/7P/6K1 b - - 1 60",
+      "side_to_move": "black",
+      "solution": [
+        "a3b4",
+        "e5e6",
+        "b3b2"
+      ],
+      "rating": 969,
+      "rating_deviation": 76,
+      "popularity": 98,
+      "plays": 1717,
+      "themes": [
+        "advancedpawn",
+        "crushing",
+        "endgame",
+        "hangingpiece",
+        "master",
+        "mastervsmaster",
+        "short"
+      ],
+      "opening_tags": [],
+      "active": true,
+      "validated": true,
+      "engine_evaluation": {
+        "depth": 14,
+        "engine": "Stockfish 19",
+        "best_move": "a3b4",
+        "checked_at": "2026-12-20T09:12:14.132011+00:00",
+        "mate_white": null,
+        "tolerance_cp": 35,
+        "solution_move": "a3b4",
+        "score_cp_white": -803,
+        "solution_loss_cp": 0,
+        "principal_variation": [
+          "a3b4",
+          "e5e6",
+          "b3b2",
+          "h2h4",
+          "b2b1q",
+          "g1g2",
+          "b1a2",
+          "g2g1",
+          "a2e6",
+          "g1g2",
+          "e6d5",
+          "g2g1"
+        ],
+        "solution_mate_to_move": null,
+        "solution_is_engine_best": true,
+        "solution_score_cp_to_move": 803
+      },
+      "locations": [
+        {
+          "pointer": "/ranks/0/divisions/2/units/0/lessons/2/sections/0/challenge",
+          "after_source_plies": 0
+        },
+        {
+          "pointer": "/ranks/0/divisions/2/units/0/lessons/2/illustrations/0",
+          "after_source_plies": 1
+        },
+        {
+          "pointer": "/ranks/0/divisions/2/units/0/lessons/2/examples/0",
+          "after_source_plies": 0
+        },
+        {
+          "pointer": "/ranks/0/divisions/2/units/0/lessons/2/questions/0",
+          "role": "Knowledge check on the lesson position or idea"
+        },
+        {
+          "pointer": "/ranks/0/divisions/2/units/0/lessons/2/questions/1",
+          "role": "Knowledge check on the lesson position or idea"
+        }
+      ]
+    },
+    "lichess-0KFo9": {
+      "rank": "novice",
+      "rank_index": 0,
+      "division": "Division II",
+      "division_index": 1,
+      "unit": "novice-ii-pawn-endings",
+      "lesson": "novice-ii-king-helper",
+      "database_id": 34639,
+      "source": "lichess",
+      "source_puzzle_id": "0KFo9",
+      "code": "lichess-0KFo9",
+      "source_game_url": "https://lichess.org/game/IBsYrJ77/black#106",
+      "file": "stockfish-lichess-library-part-001.csv.gz",
+      "row": 32592,
+      "fen": "8/8/8/5K1p/7P/6k1/8/8 w - - 1 54",
+      "side_to_move": "white",
+      "solution": [
+        "f5g5",
+        "g3f3",
+        "g5h5"
+      ],
+      "rating": 657,
+      "rating_deviation": 83,
+      "popularity": 100,
+      "plays": 263,
+      "themes": [
+        "crushing",
+        "endgame",
+        "master",
+        "pawnendgame",
+        "short"
+      ],
+      "opening_tags": [],
+      "active": true,
+      "validated": true,
+      "engine_evaluation": {
+        "depth": 14,
+        "engine": "Stockfish 19",
+        "best_move": "f5g5",
+        "checked_at": "2026-12-20T03:22:05.701128+00:00",
+        "mate_white": null,
+        "tolerance_cp": 35,
+        "solution_move": "f5g5",
+        "score_cp_white": 2498,
+        "solution_loss_cp": 0,
+        "principal_variation": [
+          "f5g5",
+          "g3f3",
+          "g5h5",
+          "f3e4",
+          "h5g6",
+          "e4e5",
+          "h4h5",
+          "e5f4",
+          "h5h6",
+          "f4e5",
+          "h6h7",
+          "e5f4"
+        ],
+        "solution_mate_to_move": null,
+        "solution_is_engine_best": true,
+        "solution_score_cp_to_move": 2498
+      },
+      "locations": [
+        {
+          "pointer": "/ranks/0/divisions/3/units/2/lessons/0/sections/0/challenge",
+          "after_source_plies": 0
+        },
+        {
+          "pointer": "/ranks/0/divisions/3/units/2/lessons/0/sections/1/challenge",
+          "after_source_plies": 2
+        },
+        {
+          "pointer": "/ranks/0/divisions/3/units/2/lessons/0/examples/0",
+          "after_source_plies": 0
+        },
+        {
+          "pointer": "/ranks/0/divisions/3/units/2/lessons/0/questions/0",
+          "role": "Knowledge check on the lesson position or idea"
+        },
+        {
+          "pointer": "/ranks/0/divisions/3/units/2/lessons/0/questions/1",
+          "role": "Knowledge check on the lesson position or idea"
+        },
+        {
+          "pointer": "/ranks/0/divisions/3/units/2/lessons/0/questions/2",
+          "role": "Knowledge check on the lesson position or idea"
+        }
+      ]
+    },
+    "lichess-0IuGl": {
+      "rank": "novice",
+      "rank_index": 0,
+      "division": "Division II",
+      "division_index": 1,
+      "unit": "novice-ii-pawn-endings",
+      "lesson": "novice-ii-race",
+      "database_id": 32511,
+      "source": "lichess",
+      "source_puzzle_id": "0IuGl",
+      "code": "lichess-0IuGl",
+      "source_game_url": "https://lichess.org/game/n7MilwsX#131",
+      "file": "stockfish-lichess-library-part-001.csv.gz",
+      "row": 30464,
+      "fen": "8/8/3K4/4P3/3P4/2p5/8/5k2 b - - 1 66",
+      "side_to_move": "black",
+      "solution": [
+        "c3c2",
+        "e5e6",
+        "c2c1q"
+      ],
+      "rating": 400,
+      "rating_deviation": 100,
+      "popularity": 100,
+      "plays": 322,
+      "themes": [
+        "advancedpawn",
+        "crushing",
+        "endgame",
+        "pawnendgame",
+        "promotion",
+        "short"
+      ],
+      "opening_tags": [],
+      "active": true,
+      "validated": true,
+      "engine_evaluation": {
+        "depth": 14,
+        "engine": "Stockfish 19",
+        "best_move": "c3c2",
+        "checked_at": "2026-12-20T02:39:54.926162+00:00",
+        "mate_white": null,
+        "tolerance_cp": 35,
+        "solution_move": "c3c2",
+        "score_cp_white": -348,
+        "solution_loss_cp": 0,
+        "principal_variation": [
+          "c3c2",
+          "e5e6",
+          "c2c1q",
+          "d6d7",
+          "c1g5",
+          "e6e7",
+          "g5d5",
+          "d7e8",
+          "d5d4",
+          "e8f7",
+          "d4d7",
+          "f7f8"
+        ],
+        "solution_mate_to_move": null,
+        "solution_is_engine_best": true,
+        "solution_score_cp_to_move": 348
+      },
+      "locations": [
+        {
+          "pointer": "/ranks/0/divisions/3/units/2/lessons/2/sections/0/challenge",
+          "after_source_plies": 0
+        },
+        {
+          "pointer": "/ranks/0/divisions/3/units/2/lessons/2/illustrations/0",
+          "after_source_plies": 2
+        },
+        {
+          "pointer": "/ranks/0/divisions/3/units/2/lessons/2/examples/0",
+          "after_source_plies": 0
+        },
+        {
+          "pointer": "/ranks/0/divisions/3/units/2/lessons/2/questions/0",
+          "role": "Knowledge check on the lesson position or idea"
+        },
+        {
+          "pointer": "/ranks/0/divisions/3/units/2/lessons/2/questions/1",
+          "role": "Knowledge check on the lesson position or idea"
+        },
+        {
+          "pointer": "/ranks/0/divisions/3/units/2/lessons/2/questions/2",
+          "role": "Knowledge check on the lesson position or idea"
+        },
+        {
+          "pointer": "/ranks/0/divisions/3/units/2/lessons/2/questions/3",
+          "role": "Knowledge check on the lesson position or idea"
+        }
+      ]
+    },
+    "lichess-1N1SD": {
+      "rank": "novice",
+      "rank_index": 0,
+      "division": "Division I",
+      "division_index": 0,
+      "unit": "novice-i-mate-and-stalemate",
+      "lesson": "novice-i-queen-contact",
+      "database_id": 139513,
+      "source": "lichess",
+      "source_puzzle_id": "1N1SD",
+      "code": "lichess-1N1SD",
+      "source_game_url": "https://lichess.org/game/LnRZ6UL1/black#124",
+      "file": "stockfish-lichess-library-part-002.csv.gz",
+      "row": 62466,
+      "fen": "8/8/8/8/8/p7/k1K5/1q4Q1 w - - 0 63",
+      "side_to_move": "white",
+      "solution": [
+        "g1b1"
+      ],
+      "rating": 535,
+      "rating_deviation": 102,
+      "popularity": 93,
+      "plays": 1145,
+      "themes": [
+        "endgame",
+        "mate",
+        "matein1",
+        "onemove",
+        "queenendgame"
+      ],
+      "opening_tags": [],
+      "active": true,
+      "validated": true,
+      "engine_evaluation": {
+        "depth": 14,
+        "engine": "Stockfish 19",
+        "best_move": "g1b1",
+        "checked_at": "2026-12-20T02:52:26.355709+00:00",
+        "mate_white": 1,
+        "tolerance_cp": 35,
+        "solution_move": "g1b1",
+        "score_cp_white": 99999,
+        "solution_loss_cp": 0,
+        "principal_variation": [
+          "g1b1"
+        ],
+        "solution_mate_to_move": 1,
+        "solution_is_engine_best": true,
+        "solution_score_cp_to_move": 99999
+      },
+      "locations": [
+        {
+          "pointer": "/ranks/0/divisions/4/units/0/lessons/1/sections/0/challenge",
+          "after_source_plies": 0
+        },
+        {
+          "pointer": "/ranks/0/divisions/4/units/0/lessons/1/illustrations/0",
+          "after_source_plies": 1
+        },
+        {
+          "pointer": "/ranks/0/divisions/4/units/0/lessons/1/examples/0",
+          "after_source_plies": 0
+        },
+        {
+          "pointer": "/ranks/0/divisions/4/units/0/lessons/1/questions/0",
+          "role": "Knowledge check on the lesson position or idea"
+        },
+        {
+          "pointer": "/ranks/0/divisions/4/units/0/lessons/1/questions/1",
+          "role": "Knowledge check on the lesson position or idea"
+        },
+        {
+          "pointer": "/ranks/0/divisions/4/units/0/lessons/1/questions/2",
+          "role": "Knowledge check on the lesson position or idea"
+        }
+      ]
+    },
+    "lichess-2DZJo": {
+      "rank": "novice",
+      "rank_index": 0,
+      "division": "Division I",
+      "division_index": 0,
+      "unit": "novice-i-last-reply",
+      "lesson": "novice-i-back-rank",
+      "database_id": 224546,
+      "source": "lichess",
+      "source_puzzle_id": "2DZJo",
+      "code": "lichess-2DZJo",
+      "source_game_url": "https://lichess.org/game/3GkVLHDq#59",
+      "file": "stockfish-lichess-library-part-003.csv.gz",
+      "row": 72499,
+      "fen": "4Rr2/6pk/8/8/8/8/R5PP/7K b - - 0 30",
+      "side_to_move": "black",
+      "solution": [
+        "f8f1"
+      ],
+      "rating": 531,
+      "rating_deviation": 87,
+      "popularity": 100,
+      "plays": 164,
+      "themes": [
+        "backrankmate",
+        "endgame",
+        "mate",
+        "matein1",
+        "onemove",
+        "rookendgame"
+      ],
+      "opening_tags": [],
+      "active": true,
+      "validated": true,
+      "engine_evaluation": {
+        "depth": 14,
+        "engine": "Stockfish 19",
+        "best_move": "f8f1",
+        "checked_at": "2026-12-20T02:51:53.184904+00:00",
+        "mate_white": -1,
+        "tolerance_cp": 35,
+        "solution_move": "f8f1",
+        "score_cp_white": -99999,
+        "solution_loss_cp": 0,
+        "principal_variation": [
+          "f8f1"
+        ],
+        "solution_mate_to_move": 1,
+        "solution_is_engine_best": true,
+        "solution_score_cp_to_move": 99999
+      },
+      "locations": [
+        {
+          "pointer": "/ranks/0/divisions/4/units/1/lessons/1/sections/0/challenge",
+          "after_source_plies": 0
+        },
+        {
+          "pointer": "/ranks/0/divisions/4/units/1/lessons/1/illustrations/0",
+          "after_source_plies": 1
+        },
+        {
+          "pointer": "/ranks/0/divisions/4/units/1/lessons/1/examples/0",
+          "after_source_plies": 0
+        },
+        {
+          "pointer": "/ranks/0/divisions/4/units/1/lessons/1/questions/0",
+          "role": "Knowledge check on the lesson position or idea"
+        },
+        {
+          "pointer": "/ranks/0/divisions/4/units/1/lessons/1/questions/1",
+          "role": "Knowledge check on the lesson position or idea"
+        },
+        {
+          "pointer": "/ranks/0/divisions/4/units/1/lessons/1/questions/2",
+          "role": "Knowledge check on the lesson position or idea"
+        }
+      ]
+    },
+    "lichess-01zaV": {
+      "rank": "novice",
+      "rank_index": 0,
+      "division": "Division I",
+      "division_index": 0,
+      "unit": "novice-i-last-reply",
+      "lesson": "novice-i-last-block",
+      "database_id": 5221,
+      "source": "lichess",
+      "source_puzzle_id": "01zaV",
+      "code": "lichess-01zaV",
+      "source_game_url": "https://lichess.org/game/7bLOOk6f/black#84",
+      "file": "stockfish-lichess-library-part-001.csv.gz",
+      "row": 3174,
+      "fen": "7k/6pp/8/8/R7/2Pr4/1P4K1/8 w - - 2 43",
+      "side_to_move": "white",
+      "solution": [
+        "a4a8",
+        "d3d8",
+        "a8d8"
+      ],
+      "rating": 447,
+      "rating_deviation": 119,
+      "popularity": 94,
+      "plays": 566,
+      "themes": [
+        "backrankmate",
+        "endgame",
+        "master",
+        "mate",
+        "matein2",
+        "rookendgame",
+        "short"
+      ],
+      "opening_tags": [],
+      "active": true,
+      "validated": true,
+      "engine_evaluation": {
+        "depth": 14,
+        "engine": "Stockfish 19",
+        "best_move": "a4a8",
+        "checked_at": "2026-12-20T02:43:23.443749+00:00",
+        "mate_white": 2,
+        "tolerance_cp": 35,
+        "solution_move": "a4a8",
+        "score_cp_white": 99998,
+        "solution_loss_cp": 0,
+        "principal_variation": [
+          "a4a8",
+          "d3d8",
+          "a8d8"
+        ],
+        "solution_mate_to_move": 2,
+        "solution_is_engine_best": true,
+        "solution_score_cp_to_move": 99998
+      },
+      "locations": [
+        {
+          "pointer": "/ranks/0/divisions/4/units/1/lessons/3/sections/0/challenge",
+          "after_source_plies": 0
+        },
+        {
+          "pointer": "/ranks/0/divisions/4/units/1/lessons/3/sections/1/challenge",
+          "after_source_plies": 1
+        },
+        {
+          "pointer": "/ranks/0/divisions/4/units/1/lessons/3/sections/2/challenge",
+          "after_source_plies": 2
+        },
+        {
+          "pointer": "/ranks/0/divisions/4/units/1/lessons/3/examples/0",
+          "after_source_plies": 0
+        },
+        {
+          "pointer": "/ranks/0/divisions/4/units/1/lessons/3/questions/0",
+          "role": "Knowledge check on the lesson position or idea"
+        },
+        {
+          "pointer": "/ranks/0/divisions/4/units/1/lessons/3/questions/1",
+          "role": "Knowledge check on the lesson position or idea"
+        }
+      ]
+    },
+    "lichess-25bvW": {
+      "rank": "novice",
+      "rank_index": 0,
+      "division": "Division I",
+      "division_index": 0,
+      "unit": "novice-i-first-game",
+      "lesson": "novice-i-final-position",
+      "database_id": 211768,
+      "source": "lichess",
+      "source_puzzle_id": "25bvW",
+      "code": "lichess-25bvW",
+      "source_game_url": "https://lichess.org/game/dPAMz0RK#49",
+      "file": "stockfish-lichess-library-part-003.csv.gz",
+      "row": 59721,
+      "fen": "r4rk1/2p3p1/p2p3P/4pq2/8/1PNP2R1/1P3P2/R2QK3 b Q - 0 25",
+      "side_to_move": "black",
+      "solution": [
+        "f5f2"
+      ],
+      "rating": 552,
+      "rating_deviation": 92,
+      "popularity": 100,
+      "plays": 463,
+      "themes": [
+        "attackingf2f7",
+        "mate",
+        "matein1",
+        "middlegame",
+        "onemove"
+      ],
+      "opening_tags": [],
+      "active": true,
+      "validated": true,
+      "engine_evaluation": {
+        "depth": 14,
+        "engine": "Stockfish 19",
+        "best_move": "f5f2",
+        "checked_at": "2026-12-20T02:54:56.654209+00:00",
+        "mate_white": -1,
+        "tolerance_cp": 35,
+        "solution_move": "f5f2",
+        "score_cp_white": -99999,
+        "solution_loss_cp": 0,
+        "principal_variation": [
+          "f5f2"
+        ],
+        "solution_mate_to_move": 1,
+        "solution_is_engine_best": true,
+        "solution_score_cp_to_move": 99999
+      },
+      "locations": [
+        {
+          "pointer": "/ranks/0/divisions/4/units/2/lessons/2/sections/0/challenge",
+          "after_source_plies": 0
+        },
+        {
+          "pointer": "/ranks/0/divisions/4/units/2/lessons/2/illustrations/0",
+          "after_source_plies": 1
+        },
+        {
+          "pointer": "/ranks/0/divisions/4/units/2/lessons/2/examples/0",
+          "after_source_plies": 0
+        },
+        {
+          "pointer": "/ranks/0/divisions/4/units/2/lessons/2/questions/0",
+          "role": "Knowledge check on the lesson position or idea"
+        },
+        {
+          "pointer": "/ranks/0/divisions/4/units/2/lessons/2/questions/1",
+          "role": "Knowledge check on the lesson position or idea"
+        },
+        {
+          "pointer": "/ranks/0/divisions/4/units/2/lessons/2/questions/2",
+          "role": "Knowledge check on the lesson position or idea"
+        },
+        {
+          "pointer": "/ranks/0/divisions/4/units/2/lessons/2/questions/3",
+          "role": "Knowledge check on the lesson position or idea"
+        }
+      ]
+    }
+  },
+  "other_lessons": [
+    {
+      "lesson": "novice-v-read-the-board-squares",
+      "pointer": "/ranks/0/divisions/0/units/0/lessons/0",
+      "origin": "Adapted pilot teaching position"
+    },
+    {
+      "lesson": "novice-v-corners",
+      "pointer": "/ranks/0/divisions/0/units/1/lessons/0",
+      "origin": "Authored teaching position or opening sequence"
+    },
+    {
+      "lesson": "novice-v-home-ranks",
+      "pointer": "/ranks/0/divisions/0/units/1/lessons/1",
+      "origin": "Authored teaching position or opening sequence"
+    },
+    {
+      "lesson": "novice-v-turns",
+      "pointer": "/ranks/0/divisions/0/units/1/lessons/2",
+      "origin": "Authored teaching position or opening sequence"
+    },
+    {
+      "lesson": "novice-v-friendly-block",
+      "pointer": "/ranks/0/divisions/0/units/2/lessons/0",
+      "origin": "Authored teaching position or opening sequence"
+    },
+    {
+      "lesson": "novice-v-unlock",
+      "pointer": "/ranks/0/divisions/0/units/2/lessons/1",
+      "origin": "Authored teaching position or opening sequence"
+    },
+    {
+      "lesson": "novice-v-meeting-point",
+      "pointer": "/ranks/0/divisions/0/units/2/lessons/2",
+      "origin": "Authored teaching position or opening sequence"
+    },
+    {
+      "lesson": "novice-iv-knight-jumps",
+      "pointer": "/ranks/0/divisions/1/units/0/lessons/0",
+      "origin": "Adapted pilot teaching position"
+    },
+    {
+      "lesson": "novice-iv-pawn-moves",
+      "pointer": "/ranks/0/divisions/1/units/0/lessons/1",
+      "origin": "Adapted pilot teaching position"
+    },
+    {
+      "lesson": "novice-iv-queen-lines",
+      "pointer": "/ranks/0/divisions/1/units/0/lessons/2",
+      "origin": "Adapted pilot teaching position"
+    },
+    {
+      "lesson": "novice-iv-king-steps",
+      "pointer": "/ranks/0/divisions/1/units/0/lessons/3",
+      "origin": "Adapted pilot teaching position"
+    },
+    {
+      "lesson": "novice-iv-double-step",
+      "pointer": "/ranks/0/divisions/1/units/1/lessons/0",
+      "origin": "Authored teaching position or opening sequence"
+    },
+    {
+      "lesson": "novice-iv-locked",
+      "pointer": "/ranks/0/divisions/1/units/1/lessons/1",
+      "origin": "Authored teaching position or opening sequence"
+    },
+    {
+      "lesson": "novice-iv-chain",
+      "pointer": "/ranks/0/divisions/1/units/1/lessons/2",
+      "origin": "Authored teaching position or opening sequence"
+    },
+    {
+      "lesson": "novice-iv-count-trade",
+      "pointer": "/ranks/0/divisions/1/units/2/lessons/0",
+      "origin": "Authored teaching position or opening sequence"
+    },
+    {
+      "lesson": "novice-iv-add-a-guard",
+      "pointer": "/ranks/0/divisions/1/units/2/lessons/2",
+      "origin": "Authored teaching position or opening sequence"
+    },
+    {
+      "lesson": "novice-iii-give-check",
+      "pointer": "/ranks/0/divisions/2/units/0/lessons/0",
+      "origin": "Adapted pilot teaching position"
+    },
+    {
+      "lesson": "novice-iii-escape-check",
+      "pointer": "/ranks/0/divisions/2/units/0/lessons/1",
+      "origin": "Adapted pilot teaching position"
+    },
+    {
+      "lesson": "novice-iii-block-check",
+      "pointer": "/ranks/0/divisions/2/units/0/lessons/3",
+      "origin": "Adapted pilot teaching position"
+    },
+    {
+      "lesson": "novice-iii-mate-or-stalemate",
+      "pointer": "/ranks/0/divisions/2/units/0/lessons/4",
+      "origin": "Adapted pilot teaching position"
+    },
+    {
+      "lesson": "novice-iii-shield",
+      "pointer": "/ranks/0/divisions/2/units/1/lessons/0",
+      "origin": "Authored teaching position or opening sequence"
+    },
+    {
+      "lesson": "novice-iii-knight-check",
+      "pointer": "/ranks/0/divisions/2/units/1/lessons/1",
+      "origin": "Authored teaching position or opening sequence"
+    },
+    {
+      "lesson": "novice-iii-guarded-check",
+      "pointer": "/ranks/0/divisions/2/units/1/lessons/2",
+      "origin": "Authored teaching position or opening sequence"
+    },
+    {
+      "lesson": "novice-iii-piece-letters",
+      "pointer": "/ranks/0/divisions/2/units/2/lessons/0",
+      "origin": "Authored teaching position or opening sequence"
+    },
+    {
+      "lesson": "novice-iii-capture-sign",
+      "pointer": "/ranks/0/divisions/2/units/2/lessons/1",
+      "origin": "Authored teaching position or opening sequence"
+    },
+    {
+      "lesson": "novice-iii-check-sign",
+      "pointer": "/ranks/0/divisions/2/units/2/lessons/2",
+      "origin": "Authored teaching position or opening sequence"
+    },
+    {
+      "lesson": "novice-ii-castling",
+      "pointer": "/ranks/0/divisions/3/units/0/lessons/0",
+      "origin": "Adapted pilot teaching position"
+    },
+    {
+      "lesson": "novice-ii-castle-route",
+      "pointer": "/ranks/0/divisions/3/units/0/lessons/1",
+      "origin": "Authored teaching position or opening sequence"
+    },
+    {
+      "lesson": "novice-ii-en-passant",
+      "pointer": "/ranks/0/divisions/3/units/0/lessons/2",
+      "origin": "Adapted pilot teaching position"
+    },
+    {
+      "lesson": "novice-ii-promote",
+      "pointer": "/ranks/0/divisions/3/units/0/lessons/3",
+      "origin": "Adapted pilot teaching position"
+    },
+    {
+      "lesson": "novice-ii-centre",
+      "pointer": "/ranks/0/divisions/3/units/1/lessons/0",
+      "origin": "Authored teaching position or opening sequence"
+    },
+    {
+      "lesson": "novice-ii-develop",
+      "pointer": "/ranks/0/divisions/3/units/1/lessons/1",
+      "origin": "Authored teaching position or opening sequence"
+    },
+    {
+      "lesson": "novice-ii-castle-in-play",
+      "pointer": "/ranks/0/divisions/3/units/1/lessons/2",
+      "origin": "Authored teaching position or opening sequence"
+    },
+    {
+      "lesson": "novice-ii-catch",
+      "pointer": "/ranks/0/divisions/3/units/2/lessons/1",
+      "origin": "Authored teaching position or opening sequence"
+    },
+    {
+      "lesson": "novice-i-rook-mate",
+      "pointer": "/ranks/0/divisions/4/units/0/lessons/0",
+      "origin": "Adapted pilot teaching position"
+    },
+    {
+      "lesson": "novice-i-avoid-stalemate",
+      "pointer": "/ranks/0/divisions/4/units/0/lessons/2",
+      "origin": "Adapted pilot teaching position"
+    },
+    {
+      "lesson": "novice-i-flight",
+      "pointer": "/ranks/0/divisions/4/units/1/lessons/0",
+      "origin": "Authored teaching position or opening sequence"
+    },
+    {
+      "lesson": "novice-i-draw-test",
+      "pointer": "/ranks/0/divisions/4/units/1/lessons/2",
+      "origin": "Authored teaching position or opening sequence"
+    },
+    {
+      "lesson": "novice-i-trace-start",
+      "pointer": "/ranks/0/divisions/4/units/2/lessons/0",
+      "origin": "Authored teaching position or opening sequence"
+    },
+    {
+      "lesson": "novice-i-repair",
+      "pointer": "/ranks/0/divisions/4/units/2/lessons/1",
+      "origin": "Authored teaching position or opening sequence"
+    }
+  ]
+}
