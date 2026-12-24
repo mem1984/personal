@@ -1,0 +1,1164 @@
+{
+  "schema_version": 1,
+  "ranks": [
+    {
+      "slug": "novice",
+      "index": 0,
+      "title": "Novice",
+      "division_path_active": false,
+      "divisions": [
+        {
+          "index": 4,
+          "title": "Division V",
+          "units": [
+            {
+              "slug": "novice-v-read-the-board",
+              "title": "Read a square, trace a line",
+              "description": "Name a destination square and trace a legal rook or bishop capture. Read coordinates aloud on a sparse board, then find a clear route in two game positions.",
+              "objectives": [
+                "Name a destination square and trace a legal rook or bishop capture.",
+                "Tell files from ranks.",
+                "Identify the first blocker on a line."
+              ],
+              "difficulty": "beginner",
+              "required": true,
+              "order": 1,
+              "estimated_minutes": 15,
+              "is_published": false,
+              "prerequisites": [],
+              "lessons": [
+                {
+                  "slug": "novice-v-read-the-board-squares",
+                  "title": "A letter and a number",
+                  "introduction": "Find the letter first and the number second. Meet them at one square.",
+                  "estimated_minutes": 5,
+                  "xp_reward": 25,
+                  "is_published": false,
+                  "sections": [
+                    {
+                      "heading": "Read the position",
+                      "body": "White starts at the bottom in this view. Files are columns labelled a to h from left to right. Ranks are rows numbered 1 to 8 from bottom to top. The castle-shaped piece is a rook. It slides straight across empty squares.",
+                      "challenge": {
+                        "fen": "7k/6r1/8/8/8/8/1R6/K7 w - - 0 1",
+                        "from": "b2",
+                        "to": [
+                          "b5"
+                        ],
+                        "prompt": "Take the white rook on b2 up three squares, staying on file b.",
+                        "retry": "Keep the letter b. Count b3, b4 and one more square.",
+                        "success": "You landed on b5. The number changed while the letter stayed the same."
+                      }
+                    },
+                    {
+                      "heading": "Try either side",
+                      "body": "After Black replies, b5 has a neighbour on each side along the row. Both are empty.",
+                      "challenge": {
+                        "fen": "7k/4r3/8/1R6/8/8/8/K7 w - - 2 2",
+                        "from": "b5",
+                        "to": [
+                          "a5",
+                          "c5"
+                        ],
+                        "prompt": "Slide the rook one square sideways in either direction.",
+                        "retry": "Keep the number 5. Change the file by one letter.",
+                        "success": "Both a5 and c5 are one step from b5 along the same rank."
+                      }
+                    }
+                  ],
+                  "illustrations": [
+                    {
+                      "fen": "7k/4r3/8/1R6/8/8/8/K7 w - - 2 2",
+                      "caption": "The rooks are on b5 and e7. Follow row 5 across to file e to find e5."
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "title": "Replay · A letter and a number",
+                      "prompt": "Pause before each move. Find the letter first and the number second. Meet them at one square.",
+                      "fen": "7k/6r1/8/8/8/8/1R6/K7 w - - 0 1",
+                      "moves": [
+                        {
+                          "uci": "b2b5",
+                          "annotation": "The rook stays in column b and arrives on row 5."
+                        },
+                        {
+                          "uci": "g7e7",
+                          "annotation": "Black slides across row 7. The letter changes from g to e."
+                        },
+                        {
+                          "uci": "b5e5",
+                          "annotation": "White crosses row 5 and stops on the same file as the black rook."
+                        }
+                      ]
+                    }
+                  ],
+                  "questions": [
+                    {
+                      "prompt": "On b5, which part tells you the column?",
+                      "options": [
+                        "b",
+                        "The colour of the square",
+                        "5"
+                      ],
+                      "correct_option": 0,
+                      "explanation": "A file is a column named with a letter."
+                    },
+                    {
+                      "prompt": "Which pair is on one rank?",
+                      "options": [
+                        "e5 and e7",
+                        "b2 and e5",
+                        "b5 and e5"
+                      ],
+                      "correct_option": 2,
+                      "explanation": "Both squares have the number 5."
+                    },
+                    {
+                      "prompt": "If you turn the board to see Black’s side, what is the new name of b2?",
+                      "options": [
+                        "b2",
+                        "g7",
+                        "b7"
+                      ],
+                      "correct_option": 0,
+                      "explanation": "The view rotates. The square keeps its name."
+                    }
+                  ]
+                },
+                {
+                  "slug": "novice-v-read-the-board-rook",
+                  "title": "The first occupied square",
+                  "introduction": "Trace a straight line from the rook until you meet a piece.",
+                  "estimated_minutes": 5,
+                  "xp_reward": 25,
+                  "is_published": false,
+                  "sections": [
+                    {
+                      "heading": "Read the position",
+                      "body": "A rook can slide any distance along a row or column. A friendly piece stops it. If the first piece belongs to the opponent, the rook can take its place. That is a capture. Here the black rook sits on d8.",
+                      "challenge": {
+                        "fen": "3r2k1/2p2pp1/p6p/8/8/2P4P/2P2PP1/3Q2KR b - - 0 25",
+                        "from": "d8",
+                        "to": [
+                          "d1"
+                        ],
+                        "prompt": "Play Black. Capture the white queen on the d-file.",
+                        "retry": "Start at d8 and follow the column towards rank 1. No piece can be jumped.",
+                        "success": "The rook takes the queen on d1. It also attacks the king along the first rank."
+                      }
+                    }
+                  ],
+                  "illustrations": [
+                    {
+                      "fen": "6k1/2p2pp1/p6p/8/8/2P4P/2P2PP1/3r2KR w - - 0 26",
+                      "caption": "From d1 the rook looks through e1 and f1 to the white king on g1."
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "title": "Replay · The first occupied square",
+                      "prompt": "Pause before each move. Trace a straight line from the rook until you meet a piece.",
+                      "fen": "3r2k1/2p2pp1/p6p/8/8/2P4P/2P2PP1/3Q2KR b - - 0 25",
+                      "moves": [
+                        {
+                          "uci": "d8d1",
+                          "annotation": "The d-file is clear down to the queen. From d1 the rook attacks the king. That attack is called check."
+                        },
+                        {
+                          "uci": "g1h2",
+                          "annotation": "The king steps off the first rank and clears the path to h1."
+                        },
+                        {
+                          "uci": "d1h1",
+                          "annotation": "The rook turns along the row to take the other rook. White can take it back, but the queen is already gone."
+                        }
+                      ]
+                    }
+                  ],
+                  "questions": [
+                    {
+                      "prompt": "Which route can a rook follow in one move on a clear board?",
+                      "options": [
+                        "d8 to e7",
+                        "d8 to h4",
+                        "d8 to d1"
+                      ],
+                      "correct_option": 2,
+                      "explanation": "The first route keeps the file letter d."
+                    },
+                    {
+                      "prompt": "What happens to the queen when the rook captures on d1?",
+                      "options": [
+                        "It moves to d8.",
+                        "It leaves the board.",
+                        "It stays under the rook."
+                      ],
+                      "correct_option": 1,
+                      "explanation": "A capture replaces the opposing piece with the piece that moved."
+                    },
+                    {
+                      "prompt": "Suppose a black pawn stood on d5. How far down could the black rook on d8 go?",
+                      "options": [
+                        "d5",
+                        "d1",
+                        "d6"
+                      ],
+                      "correct_option": 2,
+                      "explanation": "A friendly pawn blocks d5, so the rook must stop before it."
+                    }
+                  ]
+                },
+                {
+                  "slug": "novice-v-read-the-board-bishop",
+                  "title": "Across a diagonal",
+                  "introduction": "Follow a bishop by changing file and rank together, one step at a time.",
+                  "estimated_minutes": 5,
+                  "xp_reward": 25,
+                  "is_published": false,
+                  "sections": [
+                    {
+                      "heading": "Read the position",
+                      "body": "The bishop has a slit in its top. Each diagonal step changes both coordinates by one. All the squares on a single diagonal have the same colour. Like a rook, a bishop stops at the first piece.",
+                      "challenge": {
+                        "fen": "8/8/8/5K2/k7/2B5/1P6/4r3 w - - 32 73",
+                        "from": "c3",
+                        "to": [
+                          "e1"
+                        ],
+                        "prompt": "Move White’s bishop from c3 to capture the black rook.",
+                        "retry": "Trace the diagonal through d2. Continue one step in the same direction.",
+                        "success": "The route is c3, d2, e1. The bishop takes the rook without leaving its colour."
+                      }
+                    }
+                  ],
+                  "illustrations": [
+                    {
+                      "fen": "8/8/8/5K2/8/1kB5/1P6/8 b - - 2 74",
+                      "caption": "The bishop and the pawn are neighbours on the b2–c3 diagonal."
+                    }
+                  ],
+                  "examples": [
+                    {
+                      "title": "Replay · Across a diagonal",
+                      "prompt": "Pause before each move. Follow a bishop by changing file and rank together, one step at a time.",
+                      "fen": "8/8/8/5K2/k7/2B5/1P6/4r3 w - - 32 73",
+                      "moves": [
+                        {
+                          "uci": "c3e1",
+                          "annotation": "The bishop reaches e1 through the empty d2 square."
+                        },
+                        {
+                          "uci": "a4b3",
+                          "annotation": "The black king comes close to the white pawn on b2."
+                        },
+                        {
+                          "uci": "e1c3",
+                          "annotation": "The bishop comes back to c3. It now guards b2, so the king cannot safely take the pawn."
+                        }
+                      ]
+                    }
+                  ],
+                  "questions": [
+                    {
+                      "prompt": "Which square lies between c3 and e1?",
+                      "options": [
+                        "d2",
+                        "c2",
+                        "d3"
+                      ],
+                      "correct_option": 0,
+                      "explanation": "One step right and one rank down gives d2."
+                    },
+                    {
+                      "prompt": "Where could a bishop on c3 go on an otherwise empty board?",
+                      "options": [
+                        "f6",
+                        "f5",
+                        "c6"
+                      ],
+                      "correct_option": 0,
+                      "explanation": "Three files across and three ranks up keeps the path diagonal."
+                    },
+                    {
+                      "prompt": "What if a white piece stands on d2 in the starting position?",
+                      "options": [
+                        "The bishop jumps over it.",
+                        "The capture on e1 is blocked.",
+                        "The bishop takes both pieces."
+                      ],
+                      "correct_option": 1,
+                      "explanation": "A sliding piece cannot pass through the first occupied square."
+                    },
+                    {
+                      "prompt": "After the bishop returns to c3, which white pawn does it guard?",
+                      "options": [
+                        "b3",
+                        "b2",
+                        "c2"
+                      ],
+                      "correct_option": 1,
+                      "explanation": "The diagonal from c3 reaches b2 in one step."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "title": "Division IV",
+          "units": [
+            {
+              "slug": "novice-iv-move-each-piece",
+              "title": "Move each piece",
+              "description": "Learn how knights, pawns, queens and kings move.",
+              "objectives": [
+                "Move each piece according to its pattern.",
+                "Recognize that knights jump over pieces.",
+                "Move the king only to a safe neighboring square."
+              ],
+              "difficulty": "beginner",
+              "required": true,
+              "order": 1,
+              "estimated_minutes": 20,
+              "is_published": false,
+              "prerequisites": [],
+              "lessons": [
+                {
+                  "slug": "novice-iv-knight-jumps",
+                  "title": "The knight jumps",
+                  "introduction": "A knight moves in an L shape and can jump over pieces.",
+                  "estimated_minutes": 5,
+                  "xp_reward": 25,
+                  "is_published": false,
+                  "sections": [
+                    {
+                      "heading": "Your turn",
+                      "body": "The white knight can jump over the nearby starting pawns.",
+                      "challenge": {
+                        "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+                        "from": "b1",
+                        "to": [
+                          "c3"
+                        ],
+                        "prompt": "Move the knight from b1 to c3.",
+                        "retry": "Choose c3, two files across and one rank up.",
+                        "success": "The knight jumped to c3; pieces do not block its route."
+                      }
+                    }
+                  ],
+                  "illustrations": [],
+                  "examples": [
+                    {
+                      "title": "Worked example",
+                      "prompt": "Replay the move and notice why it works.",
+                      "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+                      "moves": [
+                        {
+                          "uci": "b1c3",
+                          "annotation": "The knight jumped to c3; pieces do not block its route."
+                        }
+                      ]
+                    }
+                  ],
+                  "questions": [
+                    {
+                      "prompt": "How does a knight move?",
+                      "options": [
+                        "One square diagonally",
+                        "Two squares one way and one square sideways",
+                        "Any number of squares straight"
+                      ],
+                      "correct_option": 1,
+                      "explanation": "A knight makes a 2 by 1 L-shaped move."
+                    },
+                    {
+                      "prompt": "Can a knight jump over another piece?",
+                      "options": [
+                        "Yes",
+                        "No"
+                      ],
+                      "correct_option": 0,
+                      "explanation": "The knight is the only piece that jumps over pieces."
+                    }
+                  ]
+                },
+                {
+                  "slug": "novice-iv-pawn-moves",
+                  "title": "Pawns move and capture differently",
+                  "introduction": "A pawn moves straight ahead but captures one square diagonally.",
+                  "estimated_minutes": 5,
+                  "xp_reward": 25,
+                  "is_published": false,
+                  "sections": [
+                    {
+                      "heading": "Your turn",
+                      "body": "The white pawn on e4 can capture the black pawn one diagonal step away.",
+                      "challenge": {
+                        "fen": "7k/8/8/3p4/4P3/8/8/K7 w - - 0 1",
+                        "from": "e4",
+                        "to": [
+                          "d5"
+                        ],
+                        "prompt": "Capture the black pawn on d5 with the white pawn.",
+                        "retry": "A pawn captures one square diagonally forward.",
+                        "success": "The pawn captured on d5."
+                      }
+                    }
+                  ],
+                  "illustrations": [],
+                  "examples": [
+                    {
+                      "title": "Worked example",
+                      "prompt": "Replay the move and notice why it works.",
+                      "fen": "7k/8/8/3p4/4P3/8/8/K7 w - - 0 1",
+                      "moves": [
+                        {
+                          "uci": "e4d5",
+                          "annotation": "The pawn captured on d5."
+                        }
+                      ]
+                    }
+                  ],
+                  "questions": [
+                    {
+                      "prompt": "How does a white pawn capture?",
+                      "options": [
+                        "One square diagonally forward",
+                        "Straight ahead",
+                        "One square diagonally backward"
+                      ],
+                      "correct_option": 0,
+                      "explanation": "White pawns capture toward higher rank numbers."
+                    },
+                    {
+                      "prompt": "Can a pawn capture a piece directly in front?",
+                      "options": [
+                        "Yes",
+                        "No"
+                      ],
+                      "correct_option": 1,
+                      "explanation": "Pawns capture diagonally, not straight ahead."
+                    }
+                  ]
+                },
+                {
+                  "slug": "novice-iv-queen-lines",
+                  "title": "The queen combines two lines",
+                  "introduction": "A queen moves along a clear rank, file or diagonal.",
+                  "estimated_minutes": 5,
+                  "xp_reward": 25,
+                  "is_published": false,
+                  "sections": [
+                    {
+                      "heading": "Your turn",
+                      "body": "The path from d4 to d7 is clear and stays on one file.",
+                      "challenge": {
+                        "fen": "k7/8/8/8/3Q4/8/8/K7 w - - 0 1",
+                        "from": "d4",
+                        "to": [
+                          "d7"
+                        ],
+                        "prompt": "Move the queen from d4 to d7.",
+                        "retry": "Keep the letter d while increasing the rank.",
+                        "success": "The queen travelled up the d-file."
+                      }
+                    }
+                  ],
+                  "illustrations": [],
+                  "examples": [
+                    {
+                      "title": "Worked example",
+                      "prompt": "Replay the move and notice why it works.",
+                      "fen": "k7/8/8/8/3Q4/8/8/K7 w - - 0 1",
+                      "moves": [
+                        {
+                          "uci": "d4d7",
+                          "annotation": "The queen travelled up the d-file."
+                        }
+                      ]
+                    }
+                  ],
+                  "questions": [
+                    {
+                      "prompt": "Which routes can a queen use?",
+                      "options": [
+                        "Ranks, files and diagonals",
+                        "Only diagonals",
+                        "Only ranks"
+                      ],
+                      "correct_option": 0,
+                      "explanation": "A queen combines rook and bishop movement."
+                    },
+                    {
+                      "prompt": "Can a queen pass through another piece?",
+                      "options": [
+                        "Yes",
+                        "No"
+                      ],
+                      "correct_option": 1,
+                      "explanation": "A queen stops at the first occupied square."
+                    }
+                  ]
+                },
+                {
+                  "slug": "novice-iv-king-steps",
+                  "title": "The king takes one safe step",
+                  "introduction": "The king moves one square in any direction, but never onto an attacked square.",
+                  "estimated_minutes": 5,
+                  "xp_reward": 25,
+                  "is_published": false,
+                  "sections": [
+                    {
+                      "heading": "Your turn",
+                      "body": "The distant black king does not attack e2.",
+                      "challenge": {
+                        "fen": "k7/8/8/8/8/8/8/4K2R w K - 0 1",
+                        "from": "e1",
+                        "to": [
+                          "e2"
+                        ],
+                        "prompt": "Move the white king one square forward to e2.",
+                        "retry": "Choose the neighboring square e2.",
+                        "success": "The king moved one safe square."
+                      }
+                    }
+                  ],
+                  "illustrations": [],
+                  "examples": [
+                    {
+                      "title": "Worked example",
+                      "prompt": "Replay the move and notice why it works.",
+                      "fen": "k7/8/8/8/8/8/8/4K2R w K - 0 1",
+                      "moves": [
+                        {
+                          "uci": "e1e2",
+                          "annotation": "The king moved one safe square."
+                        }
+                      ]
+                    }
+                  ],
+                  "questions": [
+                    {
+                      "prompt": "How far can a king move in one ordinary move?",
+                      "options": [
+                        "One square",
+                        "Any number of squares",
+                        "Two squares in any direction"
+                      ],
+                      "correct_option": 0,
+                      "explanation": "A king moves one square, except when castling."
+                    },
+                    {
+                      "prompt": "May a king move onto an attacked square?",
+                      "options": [
+                        "Yes",
+                        "No"
+                      ],
+                      "correct_option": 1,
+                      "explanation": "A king may never move into check."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "title": "Division III",
+          "units": [
+            {
+              "slug": "novice-iii-check-and-replies",
+              "title": "Check and legal replies",
+              "description": "Recognize check and find a legal response before deciding whether a king is mated.",
+              "objectives": [
+                "Identify an attack on the king.",
+                "Find a safe king move or block against check.",
+                "Distinguish checkmate from stalemate."
+              ],
+              "difficulty": "beginner",
+              "required": true,
+              "order": 1,
+              "estimated_minutes": 20,
+              "is_published": false,
+              "prerequisites": [],
+              "lessons": [
+                {
+                  "slug": "novice-iii-give-check",
+                  "title": "Give check",
+                  "introduction": "A move gives check when it attacks the opposing king.",
+                  "estimated_minutes": 5,
+                  "xp_reward": 25,
+                  "is_published": false,
+                  "sections": [
+                    {
+                      "heading": "Your turn",
+                      "body": "The rook slides across rank 7, then attacks along the h-file.",
+                      "challenge": {
+                        "fen": "7k/R7/8/8/8/8/8/K7 w - - 0 1",
+                        "from": "a7",
+                        "to": [
+                          "h7"
+                        ],
+                        "prompt": "Move the rook from a7 to h7 to give check.",
+                        "retry": "Follow rank 7 across to the h-file.",
+                        "success": "The rook on h7 attacks the king on h8."
+                      }
+                    }
+                  ],
+                  "illustrations": [],
+                  "examples": [
+                    {
+                      "title": "Worked example",
+                      "prompt": "Replay the move and notice why it works.",
+                      "fen": "7k/R7/8/8/8/8/8/K7 w - - 0 1",
+                      "moves": [
+                        {
+                          "uci": "a7h7",
+                          "annotation": "The rook on h7 attacks the king on h8."
+                        }
+                      ]
+                    }
+                  ],
+                  "questions": [
+                    {
+                      "prompt": "What must a player do when their king is in check?",
+                      "options": [
+                        "Make a move that removes the check",
+                        "Move any piece even if check remains"
+                      ],
+                      "correct_option": 0,
+                      "explanation": "A legal move must remove every attack on the king."
+                    },
+                    {
+                      "prompt": "Does every check end the game?",
+                      "options": [
+                        "Yes",
+                        "No"
+                      ],
+                      "correct_option": 1,
+                      "explanation": "Only checkmate ends the game."
+                    }
+                  ]
+                },
+                {
+                  "slug": "novice-iii-escape-check",
+                  "title": "Step out of the line",
+                  "introduction": "A king can answer a line check by moving to a safe square.",
+                  "estimated_minutes": 5,
+                  "xp_reward": 25,
+                  "is_published": false,
+                  "sections": [
+                    {
+                      "heading": "Your turn",
+                      "body": "The black rook checks along the e-file; d1 is outside that line.",
+                      "challenge": {
+                        "fen": "4r2k/8/8/8/8/8/8/4K3 w - - 0 1",
+                        "from": "e1",
+                        "to": [
+                          "d1"
+                        ],
+                        "prompt": "Move the white king out of check to d1.",
+                        "retry": "Choose a neighboring square outside the e-file.",
+                        "success": "The king escaped the rook’s attack."
+                      }
+                    }
+                  ],
+                  "illustrations": [],
+                  "examples": [
+                    {
+                      "title": "Worked example",
+                      "prompt": "Replay the move and notice why it works.",
+                      "fen": "4r2k/8/8/8/8/8/8/4K3 w - - 0 1",
+                      "moves": [
+                        {
+                          "uci": "e1d1",
+                          "annotation": "The king escaped the rook’s attack."
+                        }
+                      ]
+                    }
+                  ],
+                  "questions": [
+                    {
+                      "prompt": "Why is e2 unsafe here?",
+                      "options": [
+                        "The rook still attacks the e-file",
+                        "The king cannot move forward"
+                      ],
+                      "correct_option": 0,
+                      "explanation": "The black rook controls the clear e-file."
+                    },
+                    {
+                      "prompt": "What should you check before moving a king?",
+                      "options": [
+                        "Whether its destination is attacked",
+                        "Whether it has the same colour"
+                      ],
+                      "correct_option": 0,
+                      "explanation": "A king may not move onto an attacked square."
+                    }
+                  ]
+                },
+                {
+                  "slug": "novice-iii-block-check",
+                  "title": "Block a sliding check",
+                  "introduction": "A rook or bishop check may sometimes be blocked by placing a piece between attacker and king.",
+                  "estimated_minutes": 5,
+                  "xp_reward": 25,
+                  "is_published": false,
+                  "sections": [
+                    {
+                      "heading": "Your turn",
+                      "body": "The white rook interposes on the e-file.",
+                      "challenge": {
+                        "fen": "4r2k/8/8/8/8/8/R7/4K3 w - - 0 1",
+                        "from": "a2",
+                        "to": [
+                          "e2"
+                        ],
+                        "prompt": "Move the white rook from a2 to e2 to block check.",
+                        "retry": "Place a piece between the black rook and king on e1.",
+                        "success": "The rook on e2 blocks the checking line."
+                      }
+                    }
+                  ],
+                  "illustrations": [],
+                  "examples": [
+                    {
+                      "title": "Worked example",
+                      "prompt": "Replay the move and notice why it works.",
+                      "fen": "4r2k/8/8/8/8/8/R7/4K3 w - - 0 1",
+                      "moves": [
+                        {
+                          "uci": "a2e2",
+                          "annotation": "The rook on e2 blocks the checking line."
+                        }
+                      ]
+                    }
+                  ],
+                  "questions": [
+                    {
+                      "prompt": "Can you block a knight check with an interposing piece?",
+                      "options": [
+                        "Yes",
+                        "No"
+                      ],
+                      "correct_option": 1,
+                      "explanation": "A knight jumps and has no line between itself and the king."
+                    },
+                    {
+                      "prompt": "After blocking check, what must be true?",
+                      "options": [
+                        "The king is no longer attacked",
+                        "The blocker must be a rook"
+                      ],
+                      "correct_option": 0,
+                      "explanation": "A response is legal only if every attack is removed."
+                    }
+                  ]
+                },
+                {
+                  "slug": "novice-iii-mate-or-stalemate",
+                  "title": "Mate or stalemate?",
+                  "introduction": "Checkmate means the king is attacked and has no legal reply. Stalemate means it is not attacked but has no legal move.",
+                  "estimated_minutes": 5,
+                  "xp_reward": 25,
+                  "is_published": false,
+                  "sections": [
+                    {
+                      "heading": "Your turn",
+                      "body": "The king protects the queen on g7 and covers the escape squares.",
+                      "challenge": {
+                        "fen": "7k/8/5KQ1/8/8/8/8/8 w - - 0 1",
+                        "from": "g6",
+                        "to": [
+                          "g7"
+                        ],
+                        "prompt": "Move the queen from g6 to g7 to checkmate.",
+                        "retry": "Give check next to the king; the white king protects the queen.",
+                        "success": "The king is in check and has no legal reply."
+                      }
+                    }
+                  ],
+                  "illustrations": [],
+                  "examples": [
+                    {
+                      "title": "Worked example",
+                      "prompt": "Replay the move and notice why it works.",
+                      "fen": "7k/8/5KQ1/8/8/8/8/8 w - - 0 1",
+                      "moves": [
+                        {
+                          "uci": "g6g7",
+                          "annotation": "The king is in check and has no legal reply."
+                        }
+                      ]
+                    }
+                  ],
+                  "questions": [
+                    {
+                      "prompt": "What is the difference between checkmate and stalemate?",
+                      "options": [
+                        "Mate has the king in check; stalemate does not",
+                        "Stalemate means the king is in check"
+                      ],
+                      "correct_option": 0,
+                      "explanation": "Both have no legal move, but only checkmate has the king under attack."
+                    },
+                    {
+                      "prompt": "What must a legal response to check do?",
+                      "options": [
+                        "Remove the attack on the king",
+                        "Capture the checking piece every time"
+                      ],
+                      "correct_option": 0,
+                      "explanation": "A king move, capture or block can answer check."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "title": "Division II",
+          "units": [
+            {
+              "slug": "novice-ii-special-moves",
+              "title": "Castling, en passant and promotion",
+              "description": "Learn three special moves and recognize when each is available.",
+              "objectives": [
+                "Castle only when the king and rook qualify and the route is safe.",
+                "Recognize en passant immediately after a two-square pawn move.",
+                "Promote a pawn on the final rank."
+              ],
+              "difficulty": "beginner",
+              "required": true,
+              "order": 1,
+              "estimated_minutes": 15,
+              "is_published": false,
+              "prerequisites": [],
+              "lessons": [
+                {
+                  "slug": "novice-ii-castling",
+                  "title": "Castle to safety",
+                  "introduction": "Castling moves the king two squares toward a rook and brings the rook beside it.",
+                  "estimated_minutes": 5,
+                  "xp_reward": 25,
+                  "is_published": false,
+                  "sections": [
+                    {
+                      "heading": "Your turn",
+                      "body": "Neither piece has moved, the path is clear, and no square is attacked.",
+                      "challenge": {
+                        "fen": "k7/8/8/8/8/8/8/4K2R w K - 0 1",
+                        "from": "e1",
+                        "to": [
+                          "g1"
+                        ],
+                        "prompt": "Castle kingside.",
+                        "retry": "Move the king two squares toward its rook.",
+                        "success": "The king is on g1 and rook on f1."
+                      }
+                    }
+                  ],
+                  "illustrations": [],
+                  "examples": [
+                    {
+                      "title": "Worked example",
+                      "prompt": "Replay the move and notice why it works.",
+                      "fen": "k7/8/8/8/8/8/8/4K2R w K - 0 1",
+                      "moves": [
+                        {
+                          "uci": "e1g1",
+                          "annotation": "The king is on g1 and rook on f1."
+                        }
+                      ]
+                    }
+                  ],
+                  "questions": [
+                    {
+                      "prompt": "Which two pieces move during castling?",
+                      "options": [
+                        "The king and a rook",
+                        "The king and a bishop"
+                      ],
+                      "correct_option": 0,
+                      "explanation": "Castling moves the king and rook together."
+                    },
+                    {
+                      "prompt": "Can a king castle while in check?",
+                      "options": [
+                        "Yes",
+                        "No"
+                      ],
+                      "correct_option": 1,
+                      "explanation": "The king cannot castle out of check or through an attacked square."
+                    }
+                  ]
+                },
+                {
+                  "slug": "novice-ii-en-passant",
+                  "title": "Catch the pawn en passant",
+                  "introduction": "En passant is available immediately after an enemy pawn advances two squares beside your pawn.",
+                  "estimated_minutes": 5,
+                  "xp_reward": 25,
+                  "is_published": false,
+                  "sections": [
+                    {
+                      "heading": "Your turn",
+                      "body": "White just advanced e2–e4; e3 is the en passant target.",
+                      "challenge": {
+                        "fen": "k7/8/8/8/3pP3/8/8/7K b - e3 0 1",
+                        "from": "d4",
+                        "to": [
+                          "e3"
+                        ],
+                        "prompt": "Capture the white pawn en passant with the black pawn.",
+                        "retry": "Move diagonally to e3, the square the white pawn passed over.",
+                        "success": "The white pawn was captured en passant."
+                      }
+                    }
+                  ],
+                  "illustrations": [],
+                  "examples": [
+                    {
+                      "title": "Worked example",
+                      "prompt": "Replay the move and notice why it works.",
+                      "fen": "k7/8/8/8/3pP3/8/8/7K b - e3 0 1",
+                      "moves": [
+                        {
+                          "uci": "d4e3",
+                          "annotation": "The white pawn was captured en passant."
+                        }
+                      ]
+                    }
+                  ],
+                  "questions": [
+                    {
+                      "prompt": "When is en passant available?",
+                      "options": [
+                        "Immediately after an adjacent enemy pawn moves two squares",
+                        "At any later time"
+                      ],
+                      "correct_option": 0,
+                      "explanation": "The capture must be made on the very next move."
+                    },
+                    {
+                      "prompt": "Where does the capturing pawn land?",
+                      "options": [
+                        "On the square the enemy pawn passed over",
+                        "On the enemy pawn’s starting square"
+                      ],
+                      "correct_option": 0,
+                      "explanation": "The pawn lands on the passed-over square."
+                    }
+                  ]
+                },
+                {
+                  "slug": "novice-ii-promote",
+                  "title": "Promote on the last rank",
+                  "introduction": "A pawn reaching the farthest rank must become a queen, rook, bishop or knight. This exercise uses a queen.",
+                  "estimated_minutes": 5,
+                  "xp_reward": 25,
+                  "is_published": false,
+                  "sections": [
+                    {
+                      "heading": "Your turn",
+                      "body": "The board challenge shows queen promotion; the question names all legal choices.",
+                      "challenge": {
+                        "fen": "7k/P7/8/8/8/8/8/K7 w - - 0 1",
+                        "from": "a7",
+                        "to": [
+                          "a8"
+                        ],
+                        "prompt": "Move the pawn to a8 and promote it to a queen.",
+                        "retry": "Reach rank 8 and select a queen if prompted.",
+                        "success": "The pawn promoted to a queen on a8."
+                      }
+                    }
+                  ],
+                  "illustrations": [],
+                  "examples": [
+                    {
+                      "title": "Worked example",
+                      "prompt": "Replay the move and notice why it works.",
+                      "fen": "7k/P7/8/8/8/8/8/K7 w - - 0 1",
+                      "moves": [
+                        {
+                          "uci": "a7a8q",
+                          "annotation": "The pawn promoted to a queen on a8."
+                        }
+                      ]
+                    }
+                  ],
+                  "questions": [
+                    {
+                      "prompt": "What happens when a pawn reaches the last rank?",
+                      "options": [
+                        "It promotes to a piece",
+                        "It stays a pawn"
+                      ],
+                      "correct_option": 0,
+                      "explanation": "A pawn cannot remain on the last rank."
+                    },
+                    {
+                      "prompt": "Which pieces can a pawn promote to?",
+                      "options": [
+                        "Queen, rook, bishop or knight",
+                        "King only"
+                      ],
+                      "correct_option": 0,
+                      "explanation": "Those are the four legal choices."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 0,
+          "title": "Division I",
+          "units": [
+            {
+              "slug": "novice-i-mate-and-stalemate",
+              "title": "Finish with checkmate",
+              "description": "Use a king and major piece to cover escape squares, and distinguish checkmate from stalemate.",
+              "objectives": [
+                "Deliver checkmate with a rook.",
+                "Compare a mating move with a stalemating move."
+              ],
+              "difficulty": "beginner",
+              "required": true,
+              "order": 1,
+              "estimated_minutes": 10,
+              "is_published": false,
+              "prerequisites": [],
+              "lessons": [
+                {
+                  "slug": "novice-i-rook-mate",
+                  "title": "Use the king to help the rook",
+                  "introduction": "The rook gives line check while the king covers nearby escape squares.",
+                  "estimated_minutes": 5,
+                  "xp_reward": 25,
+                  "is_published": false,
+                  "sections": [
+                    {
+                      "heading": "Your turn",
+                      "body": "The rook checks the king on h8 while the king covers g7 and g8.",
+                      "challenge": {
+                        "fen": "7k/5K2/8/8/8/8/8/R7 w - - 0 1",
+                        "from": "a1",
+                        "to": [
+                          "h1"
+                        ],
+                        "prompt": "Move the rook to h1 for checkmate.",
+                        "retry": "The rook travels across rank 1; the white king covers g7 and g8.",
+                        "success": "The rook checks along the h-file and the king covers the exits."
+                      }
+                    }
+                  ],
+                  "illustrations": [],
+                  "examples": [
+                    {
+                      "title": "Worked example",
+                      "prompt": "Replay the move and notice why it works.",
+                      "fen": "7k/5K2/8/8/8/8/8/R7 w - - 0 1",
+                      "moves": [
+                        {
+                          "uci": "a1h1",
+                          "annotation": "The rook checks along the h-file and the king covers the exits."
+                        }
+                      ]
+                    }
+                  ],
+                  "questions": [
+                    {
+                      "prompt": "Why can Black not escape to g8?",
+                      "options": [
+                        "The white king controls g8",
+                        "The rook controls g8"
+                      ],
+                      "correct_option": 0,
+                      "explanation": "The king on f7 attacks g8."
+                    },
+                    {
+                      "prompt": "What does the rook attack on h1?",
+                      "options": [
+                        "The black king on h8 along the h-file",
+                        "The white king on f7"
+                      ],
+                      "correct_option": 0,
+                      "explanation": "The h-file is clear from h1 to h8."
+                    }
+                  ]
+                },
+                {
+                  "slug": "novice-i-avoid-stalemate",
+                  "title": "Choose mate, not stalemate",
+                  "introduction": "Check whether the king is attacked before calling a position checkmate.",
+                  "estimated_minutes": 5,
+                  "xp_reward": 25,
+                  "is_published": false,
+                  "sections": [
+                    {
+                      "heading": "Your turn",
+                      "body": "Compare Qb6 and Qb7 from the same position before choosing.",
+                      "challenge": {
+                        "fen": "k7/8/2K5/1Q6/8/8/8/8 w - - 0 1",
+                        "from": "b5",
+                        "to": [
+                          "b7"
+                        ],
+                        "prompt": "Move the queen to b7 for checkmate.",
+                        "retry": "Qb6 would stalemate; choose the square that gives check.",
+                        "success": "Qb7 is checkmate; Qb6 would be stalemate."
+                      }
+                    }
+                  ],
+                  "illustrations": [],
+                  "examples": [
+                    {
+                      "title": "Worked example",
+                      "prompt": "Replay the move and notice why it works.",
+                      "fen": "k7/8/2K5/1Q6/8/8/8/8 w - - 0 1",
+                      "moves": [
+                        {
+                          "uci": "b5b7",
+                          "annotation": "Qb7 is checkmate; Qb6 would be stalemate."
+                        }
+                      ]
+                    }
+                  ],
+                  "questions": [
+                    {
+                      "prompt": "Why is Qb6 stalemate here?",
+                      "options": [
+                        "Black is not in check and has no legal move",
+                        "Black is in check and has no legal move"
+                      ],
+                      "correct_option": 0,
+                      "explanation": "Stalemate is a draw when the side to move is not in check and has no legal move."
+                    },
+                    {
+                      "prompt": "What changes with Qb7?",
+                      "options": [
+                        "The black king is in check and has no legal reply",
+                        "The black king is no longer attacked"
+                      ],
+                      "correct_option": 0,
+                      "explanation": "Qb7 checks the king on a8, leaving no legal reply."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
